@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f4f8;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #14213d;
+      color: white;
+      padding: 35px 20px;
+      text-align: center;
+    }
+
+    header img {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid white;
+      margin-bottom: 12px;
+    }
+
+    nav {
+      background: #203354;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      display: inline-block;
+      margin: 5px 10px;
+    }
+
+    main {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    section {
+      background: white;
+      padding: 25px;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #14213d;
+      margin-bottom: 12px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skills span {
+      background: #e0edff;
+      padding: 8px 18px;
+      border-radius: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      margin-top: 12px;
+    }
+
+    .btn:hover {
+      background: #1d4ed8;
+    }
+
+    footer {
+      text-align: center;
+      background: #14213d;
+      color: white;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <img src="profile.jpg" alt="Profile photo">
+    <h1>YOUR NAME</h1>
+    <p>Computer Science and Engineering (IoT) Student</p>
+  </header>
+
+  <nav>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#resume">Resume</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section id="education">
+      <h2>My Education</h2>
+      <p>Computer Science and Engineering (IoT)</p>
+      <p>Undergraduate Student</p>
+      <p>Your College Name</p>
+    </section>
+
+    <section id="skills">
+      <h2>My Skills</h2>
+      <div class="skills">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>Java</span>
+        <span>IoT</span>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <h3>Personal Portfolio Website</h3>
+      <p>
+        A personal portfolio website developed using HTML,
+        CSS and JavaScript to display my education,
+        skills, projects and contact details.
+      </p>
+    </section>
+
+    <section id="resume">
+      <h2>My Resume</h2>
+      <p>Click the button below to download my resume.</p>
+      <a class="btn" href="./resume.pdf" download>
+        Download Resume
+      </a>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <p>Send me an email for more information.</p>
+      <a class="btn" href="mailto:your@email.com">
+        Send Email
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 My Portfolio. All rights reserved.</p>
+  </footer>
+</body>
+</html>
